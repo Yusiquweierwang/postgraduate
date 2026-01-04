@@ -1,0 +1,29 @@
+<IndoorGML xmlns:ns5="http://www.opengis.net/indoorgml/1.0/core">
+  <primalSpaceFeatures>
+    <!-- 房间/走廊几何 -->
+    <ns5:CellSpaceMember>
+      <ns5:CellSpace gml:id="Room_101">
+        <geometry3D>
+          <gml:Polygon> <!-- 轮廓坐标 --> </gml:Polygon>
+        </geometry3D>
+        <dynamicProperty>
+          <functionType>通行走廊101</functionType> <!-- 扩展属性 -->
+        </dynamicProperty>
+      </ns5:CellSpace>
+    </ns5:CellSpaceMember>
+  </primalSpaceFeatures>
+  
+  <multiLayeredGraph>
+    <!-- 拓扑网络 -->
+    <ns5:TransitionMember>
+      <ns5:Transition gml:id="Door_A1">
+        <geometry>
+          <gml:LineString> <!-- 门到房间中心的连线 --> </gml:LineString>
+        </geometry>
+        <dynamicProperty>
+          <fireRating>甲级</fireRating> 
+        </dynamicProperty>
+      </ns5:Transition>
+    </ns5:TransitionMember>
+  </multiLayeredGraph>
+</IndoorGML>
